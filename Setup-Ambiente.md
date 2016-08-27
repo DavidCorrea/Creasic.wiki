@@ -1,9 +1,11 @@
-### Versiones
+### Prerequisitos
 
 * Ruby: 2.3.1
 * Rails: 5.0.0
 * PostgreSQL: 9.5.4
+* NodeJS
 * Angular: TBA 
+
 
 ### Scripts
 
