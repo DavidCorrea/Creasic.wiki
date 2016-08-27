@@ -16,6 +16,7 @@ En `/etc/postgresql/9.5/main/pg_hba.conf`:
 * `host    all             all             ::1/128                 trust`
 
 - `sudo service postgresql restart`
+- `echo "source \$HOME/.rvm/scripts/rvm" >> ~/.bashrc`
 - `gem install bundler`
 - `bundle install`
 - `rails s`
