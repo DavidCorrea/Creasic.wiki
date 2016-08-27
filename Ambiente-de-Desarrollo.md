@@ -1,1 +1,4 @@
-TBA
+- Ruby 2.3.1
+- Rails 5.0.0
+- `sudo apt-get install libpq-dev`
+- `sudo apt-get install nodejs`
