@@ -4,8 +4,7 @@
 * Rails: 5.0.0
 * PostgreSQL: 9.5.4
 * NodeJS
-* Angular: TBA 
-
+* NPM
 
 ### Scripts
 
@@ -17,6 +16,7 @@ $ sudo apt-get install postgresql postgresql-contrib
 $ sudo -u postgres createuser unix_user
 $ sudo -u postgres createdb Creasic_development
 $ sudo -u postgres createdb Creasic_test
+$ sudo npm install -g bower
 ```
 
 Para poder ejecutar comandos de Rails, se debe agregar la siguiente linea al .bashrc:
@@ -28,6 +28,7 @@ Al ser un proyecto Rails, se debe instalar las Gemas del proyecto:
 ```sh
 $ gem install bundler
 $ bundle install
+$ rake bower:install
 ```
 
 Inicializar el Server de Rails:
@@ -50,3 +51,10 @@ Puede ser que sea necesario configurar el archivo: `/etc/postgresql/9.5/main/pg_
 | host   | all       | ::1/128      | trust       |
 
 y correr luego `sudo service postgresql restart`.
+
+---
+
+Al querer correr rake bower:install
+
+‘node’: No such file or directory
+sudo apt-get install nodejs-legacy
