@@ -54,7 +54,6 @@ y correr luego `sudo service postgresql restart`.
 
 ---
 
-Al querer correr rake bower:install
+Al querer correr `rake bower:install`, puede llegar a salir `‘node’: No such file or directory`.
 
-‘node’: No such file or directory
-sudo apt-get install nodejs-legacy
+Correr: `sudo apt-get install nodejs-legacy`
