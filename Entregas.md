@@ -5,3 +5,5 @@
 (https://docs.google.com/document/d/1WboiBYFJbC4qGWK_mibKm5IVhi6PoZSULTJhmoPntSI/edit)
 * 05/11/2016 | [Entrega 2]
 (https://docs.google.com/document/d/1SLMkNyvAoBUD_jh67RWln89SozDMUcFmmNy8lweAfag/edit)
+* 12/11/2016 | [Checkpoint 2]
+(https://docs.google.com/document/d/1jEYru6DD_7L8wd9yyi7PcVW7bTV8eVT5NNEMDkri-kY/edit)
