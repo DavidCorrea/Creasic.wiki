@@ -1,3 +1,5 @@
+---------------------------
+
 * 17/09/2016 | [Prueba de Concepto](https://docs.google.com/document/d/1fEl7gd743NGfCTomwpm7P2nuKyUBl3d4MfGxRxqXa4Q/edit)
 * 08/10/2016 | [Entrega 1]
 (https://docs.google.com/document/d/1Ojz4DvODhOsBzlLV7YChKK1j7noMlWJghnxwqgo1tOk/edit)
@@ -21,3 +23,7 @@
 (https://docs.google.com/document/d/17yGyA-YLzJt5oIjAydxdez1IFUEm48LdT71E1hCwrUM/edit)
 * 12/11/2016 | [Checkpoint 2 (Nueva versión)]
 (https://docs.google.com/document/d/1TcPvXvRZDJc-x-Xpnh5EhdeKA0lsdSoSW08M6Osw0qg/edit)
+
+---------------------------
+
+* [Diagrama UML](https://www.draw.io/#G0B7JL6daaH99TS0JxOXVDa2ZjR3c)
