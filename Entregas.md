@@ -23,6 +23,8 @@
 (https://docs.google.com/document/d/17yGyA-YLzJt5oIjAydxdez1IFUEm48LdT71E1hCwrUM/edit)
 * 12/11/2016 | [Checkpoint 2 (Nueva versión)]
 (https://docs.google.com/document/d/1TcPvXvRZDJc-x-Xpnh5EhdeKA0lsdSoSW08M6Osw0qg/edit)
+* 26/11/2016 | [Entrega 3 (Nueva versión)]
+(https://docs.google.com/document/d/1YRlWJ515vPeEkjsOySNDAz9v4j60OBIN2H8jJmrelJU/edit)
 
 ---------------------------
 
