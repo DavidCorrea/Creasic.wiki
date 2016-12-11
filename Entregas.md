@@ -28,4 +28,5 @@
 
 ---------------------------
 
-* [Diagrama UML](https://www.draw.io/#G0B7JL6daaH99TS0JxOXVDa2ZjR3c)
+* [Ver diagrama UML](https://drive.google.com/file/d/0B7JL6daaH99TS0JxOXVDa2ZjR3c/view?usp=sharing)
+* [Editar diagrama UML](https://www.draw.io/#G0B7JL6daaH99TS0JxOXVDa2ZjR3c)
